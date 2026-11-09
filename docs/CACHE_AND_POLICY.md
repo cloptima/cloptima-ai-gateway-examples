@@ -16,7 +16,7 @@ A policy-level setting called `exact_cache_key_scope` controls which attribution
 
 ## Cache invalidation is an admin action, not a per-call flag
 
-The only client-invocable cache-affecting action is `POST /v1/llm/exact-cache/invalidate` (scoped by `app_id`, `policy_id`, or `model`), which requires the `ai:admin` key. It doesn't delete entries directly - it bumps a generation counter so old entries stop matching. This is a governance action for an admin to take deliberately, not something an inference call can trigger.
+Two routes clear a cache: `POST /v1/llm/policies/{policy_id}/exact-cache/invalidate` and `POST /v1/llm/policies/{policy_id}/semantic-cache/invalidate`. Each clears one policy's cache, at most once a minute per policy, and requires an `ai:admin` key held by an org owner or admin. A clear doesn't delete entries directly - the policy's existing entries simply stop matching. This is a governance action for an admin to take deliberately, not something an inference call can trigger.
 
 ## Caching latency and propagation
 
