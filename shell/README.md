@@ -94,7 +94,6 @@ Check the status with `curl -w '%{http_code}'` and read the body with `jq`.
 | `./agentic-runaway.sh` | Virtual key | Agent loop and repeated tool retries are stopped by the policy's loop and retry caps. |
 | `./exact-semantic-cache.sh` | Virtual key | Latency and token savings from exact and semantic cache hits. |
 | `./conversation-prompt-caching.sh` | Virtual key | Provider prompt caching on a growing multi-turn conversation (OpenAI and Anthropic). |
-| `./metadata-deny.sh` | Virtual key | Requests without team and app attribution are refused; attributed requests are admitted. With `CLOPTIMA_VIRTUAL_KEY`, use an unscoped key (no team or app baked in) bound to a policy that requires attribution. |
 | `./byok.sh` | Virtual key + `CLOPTIMA_PROVIDER_CREDENTIAL_ID`, or admin key + `PROVIDER_API_KEY` | Route calls through your own provider credential. |
 | `./semantic-cache-enforce.sh` | Admin key | Enforce-mode semantic cache, including the class approval it needs. |
 | `./unit-economics-roi.sh` | Admin key | Cost-center and profit-center ROI from business-outcome headers and unit metrics. |

@@ -44,7 +44,7 @@ These headers are supported on managed inference calls (`/v1/ai/...`, `/v1/messa
 | `x-cloptima-business-outcome-success` | Boolean success indicator used by unit-economics reporting. |
 | `x-cloptima-business-value-cents` | Business value attributed to the request, in cents. |
 
-A virtual key's configured team, app, and environment remain available when a request sends no attribution headers. This is why the `metadata-deny` example uses a deliberately unscoped key. Policy selection remains tied to the virtual key and its configured bindings; request headers do not select a different policy. Client-supplied tenant identity is not accepted.
+A virtual key's configured team, app, and environment remain available when a request sends no attribution headers. Policy selection remains tied to the virtual key and its configured bindings; request headers do not select a different policy. Client-supplied tenant identity is not accepted.
 
 Only documented Cloptima headers are interpreted. Arbitrary `x-cloptima-*` headers are not custom attribution fields and are not stored.
 

@@ -39,7 +39,7 @@ Generate either key in the Cloptima Console under Settings > API Keys. Except fo
 
 1. **Connect**: `quickstart-openai` or `quickstart-anthropic`.
 2. **Protect**: `pii-guardrail`, `content-safety-guardrail`, `provider-deny`, `mcp-tool-governance`.
-3. **Control cost and load**: `budget-limit`, `rate-limit`, `token-limit`, `agentic-runaway`, `metadata-deny`.
+3. **Control cost and load**: `budget-limit`, `rate-limit`, `token-limit`, `agentic-runaway`.
 4. **Optimize**: `multi-model`, `exact-semantic-cache`, `conversation-prompt-caching`.
 5. **Govern changes**: `approval-workflow`, `semantic-cache-enforce`.
 6. **Prove value**: `unit-economics-roi`, `contract-pricing`, `session-trace-audit`, `byok`.
@@ -73,7 +73,6 @@ Each directory has the same set of independent example scripts:
 | `exact-semantic-cache` | Exact-cache (enforce) and semantic-cache (observe) evidence. |
 | `conversation-prompt-caching` | Provider-side prompt caching on a growing multi-turn conversation with long system context. |
 | `provider-deny` | A non-Vertex model request blocked by a Vertex-only policy. |
-| `metadata-deny` | A deliberately unscoped key with no attribution headers, blocked. |
 | `byok` | Bring your own provider credential and route it through Cloptima's governance layer. |
 | `unit-economics-roi` | A cost-center agent (ROI vs. a pre-LLM baseline) and a profit-center agent (real booked revenue) side by side, each with its own computed report. |
 | `contract-pricing` | Seed a negotiated-rate price sheet, then read back retail vs. contracted cost on customer-owned credentials (needs `PROVIDER_API_KEY` in `.env`). |

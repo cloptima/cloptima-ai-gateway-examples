@@ -118,7 +118,6 @@ except APIStatusError as err:
 | `python -m examples.agentic_runaway` | Virtual key | Agent loop is stopped by the policy's loop-iteration and tool-retry caps. |
 | `python -m examples.exact_semantic_cache` | Virtual key | Latency and token savings from exact and semantic cache hits. |
 | `python -m examples.conversation_prompt_caching` | Virtual key | Provider prompt caching on a growing multi-turn conversation (OpenAI and Anthropic). |
-| `python -m examples.metadata_deny` | Virtual key | Requests without team and app attribution are refused; attributed requests are admitted. With `CLOPTIMA_VIRTUAL_KEY`, use an unscoped key (no team or app baked in) bound to a policy that requires attribution. |
 | `python -m examples.content_safety_guardrail` | Virtual key | Cloptima-managed content safety answers a normal request and blocks a prompt-injection attempt (requires available managed credits). |
 | `python -m examples.byok` | Virtual key + `CLOPTIMA_PROVIDER_CREDENTIAL_ID`, or admin key + `PROVIDER_API_KEY` | Route calls through your own provider credential. |
 | `python -m examples.semantic_cache_enforce` | Admin key | Enforce-mode semantic cache, including the class approval it needs. |

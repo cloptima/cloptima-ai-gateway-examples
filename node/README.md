@@ -114,7 +114,6 @@ try {
 | `npm run agentic-runaway` | Virtual key | Agent loop is stopped by the policy's loop-iteration cap. |
 | `npm run exact-semantic-cache` | Virtual key | Latency and token savings from exact and semantic cache hits. |
 | `npm run conversation-prompt-caching` | Virtual key | Provider prompt caching on a growing multi-turn conversation (OpenAI and Anthropic). |
-| `npm run metadata-deny` | Virtual key | Requests without team and app attribution are refused; attributed requests are admitted. With `CLOPTIMA_VIRTUAL_KEY`, use an unscoped key (no team or app baked in) bound to a policy that requires attribution. |
 | `npm run content-safety-guardrail` | Virtual key | Cloptima-managed content safety answers a normal request and blocks a prompt-injection attempt (requires available managed credits). |
 | `npm run byok` | Virtual key + `CLOPTIMA_PROVIDER_CREDENTIAL_ID`, or admin key + `PROVIDER_API_KEY` | Route calls through your own provider credential. |
 | `npm run semantic-cache-enforce` | Admin key | Enforce-mode semantic cache, including the class approval it needs. |

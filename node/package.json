@@ -16,7 +16,6 @@
     "exact-semantic-cache": "node src/examples/exact-semantic-cache.mjs",
     "conversation-prompt-caching": "node src/examples/conversation-prompt-caching.mjs",
     "provider-deny": "node src/examples/provider-deny.mjs",
-    "metadata-deny": "node src/examples/metadata-deny.mjs",
     "byok": "node src/examples/byok.mjs",
     "unit-economics-roi": "node src/examples/unit-economics-roi.mjs",
     "contract-pricing": "node src/examples/contract-pricing.mjs",

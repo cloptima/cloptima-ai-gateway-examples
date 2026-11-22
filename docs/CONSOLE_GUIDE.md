@@ -16,7 +16,7 @@ The console is a normal email/password login at your product console URL (e.g. `
 | Policies | `/llm/policies` | Every policy config created so far: limits, guardrails, cache modes. | Every example that creates a policy (`POST /v1/llm/policies`) |
 | Guardrails | `/llm/guardrails` | Guardrail profiles: the protected-data templates, custom rules, and content-safety check each one applies. | `pii-guardrail`, `content-safety-guardrail` |
 | Credentials | `/llm/credentials` | Virtual keys and BYOK provider credentials. | Every example (virtual keys); `byok`, `contract-pricing` (provider credential) |
-| Audit | `/llm/audit` | Blocked-request records, pending governance-queue approvals, and routing-decision trails - policy, provider, model, token, guardrail, and agentic-limit blocks, each with the reason and violation detail. | `rate-limit`, `token-limit`, `budget-limit`, `agentic-runaway`, `pii-guardrail`, `provider-deny`, `metadata-deny`, `approval-workflow`, `content-safety-guardrail`, `mcp-tool-governance`, `semantic-cache-enforce` |
+| Audit | `/llm/audit` | Blocked-request records, pending governance-queue approvals, and routing-decision trails - policy, provider, model, token, guardrail, and agentic-limit blocks, each with the reason and violation detail. | `rate-limit`, `token-limit`, `budget-limit`, `agentic-runaway`, `pii-guardrail`, `provider-deny`, `approval-workflow`, `content-safety-guardrail`, `mcp-tool-governance`, `semantic-cache-enforce` |
 | Sessions | `/llm/sessions` | Multi-turn agent session timelines: per-step tool calls, tokens, cost, and the ledger's cryptographic trace hash (`trace_sha256`) for each request. | `session-trace-audit` |
 
 ## A five-minute walk, if you'd rather click than script
